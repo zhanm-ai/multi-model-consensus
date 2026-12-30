@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+audio/models.json
+audio/*.local.json
+*.sqlite
+*.sqlite-*
+*_eval.json
+.icme-audio/

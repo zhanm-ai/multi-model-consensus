@@ -1,0 +1,20 @@
+[
+  {
+    "model": "REPLACE_MODEL_1",
+    "endpoint": "https://REPLACE_HOST/v1/chat/completions",
+    "key_env": "JUDGE_API_KEY",
+    "params": {"temperature": 0.3, "max_tokens": 32}
+  },
+  {
+    "model": "REPLACE_MODEL_2",
+    "endpoint": "https://REPLACE_HOST/v1/chat/completions",
+    "key_env": "JUDGE_API_KEY",
+    "params": {"temperature": 0.3, "max_tokens": 32}
+  },
+  {
+    "model": "REPLACE_MODEL_3",
+    "endpoint": "https://REPLACE_HOST/v1/chat/completions",
+    "key_env": "JUDGE_API_KEY",
+    "params": {"temperature": 0.3, "max_tokens": 32}
+  }
+]
