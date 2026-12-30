@@ -1,6 +1,20 @@
 # 给另一台电脑上的 Codex
 
-## 当前任务 · 第四阶段离线复核
+## 当前任务 · 第五阶段 5A，仅读已有预实验
+
+[文献与 ICME 判断](phase5/LITERATURE.md) · [第四阶段实测](phase4/RESULTS.md) · [第五阶段设计与命令](phase5/README.md)
+
+复制本段给保有 v4 数据的实验机。5B 是后续计划，本轮不启动。
+
+```text
+请在 zhanm-ai/multi-model-consensus 中仅完成 5A 离线分析。保留已有运行目录和全部真实记录。检查工作区，确保可以安全快进后用 git pull --ff-only 同步 main。ZIP 用户解压到新目录。先读 audio/phase4/RESULTS.md 和 audio/phase5/README.md。
+不要调用模型、重跑采集、启动正式 test、调整任何模型或用模拟结果代替真实数据。保持原 ICME_AUDIO_HOME。若缺少固定数据、manifest 或 v4 的 pilot/pairs.jsonl，列明缺项，停止真实结果分析。
+在仓库根目录运行 python audio/phase4/phase4_offline.py，核对 29 次展示错误和八种策略。进入 audio 目录，执行 python -m unittest -v，按第五阶段方案第 6 节运行 python phase5/offline.py --phase pilot --out <本机运行目录下新文件>。默认 2,000 次重采样。
+只回传中文脱敏汇总。列出四格错误/总数、冻结分数、10% 和 20% 召回及命中、tier 与 F 和 M2_dissent 的差、P+E 相对 P+C/P/P+swap/P+lex/P+sub 的配对差及区间，每 100 对多找到的错误数。给出两个交叉区块、G 与区间、非零音频数、F 全票的报警交叉表、M3 展示位、去掉 M3 的共同错变化。比较两来源、对侧来源校准、人工全票子集的方向。标明哪些结果有预实验内校准偏差。
+请在本地存档，记录版本与未知的服务端限制。勿上传原始记录、配置、路径、密钥、端点或数据库。本轮到此结束，不执行 5B。
+```
+
+## 第四阶段 · 已完成，以下供复现
 
 在实验机仓库根目录运行以下命令。详见[第四阶段说明与可复制任务](phase4/README.md)。
 

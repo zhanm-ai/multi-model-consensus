@@ -4,14 +4,16 @@
 
 **给三个文本裁判分配不同的参考描述，能否减少它们一起选错的情况？** 在 Clotho-Eval 和 AudioCaps-Eval 上，用听音者的偏好检验六组方案。无需本地 GPU 或模型训练。
 
-**当前进度 · 第三阶段离线诊断已完成，第四阶段待逐条验证。** v4 预实验覆盖 100 对样本、2,400 个有效回答。换参考后全票错误率从 6% 降至 4%。四段音频各有一次展示从全票错转为分歧，多数票仍错。正式集未运行。
+**第四阶段已完成，下一步是第五阶段离线分析。** v4 预实验覆盖 100 段录音、100 对候选、2,400 个有效回答。固定复核前 10%，只看分歧能找出 22.33% 的多数票错误，按谁持异议分层后为 41.61%，再追加三票并分配不同参考为 42.07%。增量尚不确定。正式集未启动。
 
-**[第四阶段实验说明](audio/phase4/README.md) · [离线脚本](audio/phase4/phase4_offline.py)**　验证优先复核强裁判反对的样本是否有用。仓库根目录执行 `python audio/phase4/phase4_offline.py --bounds` 查看汇总推算，实验机去掉 `--bounds` 复算真实投票。无需模型调用。
+**[第四阶段实测与配对区间](audio/phase4/RESULTS.md) · [文献重合与 ICME 投稿判断](audio/phase5/LITERATURE.md) · [第五阶段方案](audio/phase5/README.md) · [实验机操作说明](audio/HANDOFF.md)**
+
+第五阶段检验已知谁反对以后，换参考还能否多发现错误。已有 v4 的实验机可直接运行 `python audio/phase5/offline.py --phase pilot`。普通电脑可运行 `python audio/phase4/phase4_offline.py --bounds` 查看历史汇总推算。两者均无需调用模型。
 
 |你要做的事|入口|
 |---|---|
 |查看已完成的实验、局限和待查项|[v4 进度报告](audio/progress/README.md) · [汇总数据](audio/progress/v4_summary.json)|
-|了解和 SCUR、CLAIR-A 的区别|[论文定位与对照实验](audio/progress/RESEARCH.md)|
+|了解和 SCUR、CLAIR-A、InfoDelphi 的区别|[文献与创新性判断](audio/phase5/LITERATURE.md) · [早期研究定位](audio/progress/RESEARCH.md)|
 |换一台电脑，让 Codex 帮忙跑|[复制这段任务说明](audio/HANDOFF.md)|
 |自己配置接口、运行和续跑|[分步运行手册](audio/README.md) · [三模型配置模板](audio/models.example.json)|
 |了解研究依据、六组对照、指标和统计检验|[详细实验设计](audio/DESIGN.md)|
