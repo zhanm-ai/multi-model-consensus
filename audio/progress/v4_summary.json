@@ -1,0 +1,188 @@
+{
+  "source": "Operator's aggregate pilot report, transcribed from 2026-12-30 16:45 +08:00",
+  "scope": "pilot only; no raw votes, no test results; figures below are reported, not recomputed",
+  "run_id": "v4",
+  "base_commit": "c87c6c77f606d71552d812325b783243ad9e862a",
+  "protocol_sha256": "1f4e271555b75c5a5051481d352adbdd4fa5a472ea47d967a7c4a24f032bbe97",
+  "phase": "pilot",
+  "pairs": 100,
+  "clips": 100,
+  "orders_per_pair": 2,
+  "bootstrap_draws": 2000,
+  "valid": 2400,
+  "attempts": 2404,
+  "invalid": 4,
+  "missing_usage": 0,
+  "requested_params": {
+    "temperature": 0.3,
+    "max_tokens": 32
+  },
+  "models": {
+    "M1": "gpt-4.1-2025-04-14",
+    "M2": "gemini-helium",
+    "M3": "mai-code-2-flash"
+  },
+  "metrics_pct": {
+    "A": {
+      "accuracy": 81.5,
+      "all_wrong": null,
+      "agreement": null,
+      "wrong_given_agree": null,
+      "vote_error": 18.5,
+      "order_flip": 19
+    },
+    "B": {
+      "accuracy": 80.5,
+      "all_wrong": 17.5,
+      "agreement": 93.5,
+      "wrong_given_agree": 18.72,
+      "vote_error": 20.33,
+      "order_flip": 19
+    },
+    "C": {
+      "accuracy": 81,
+      "all_wrong": 6,
+      "agreement": 71.5,
+      "wrong_given_agree": 8.39,
+      "vote_error": 19.83,
+      "order_flip": 14
+    },
+    "D": {
+      "accuracy": 82,
+      "all_wrong": 13.5,
+      "agreement": 86.5,
+      "wrong_given_agree": 15.61,
+      "vote_error": 19.5,
+      "order_flip": 22
+    },
+    "E": {
+      "accuracy": 84,
+      "all_wrong": 4,
+      "agreement": 69,
+      "wrong_given_agree": 5.8,
+      "vote_error": 18.33,
+      "order_flip": 12
+    },
+    "F": {
+      "accuracy": 85.5,
+      "all_wrong": 5.5,
+      "agreement": 72,
+      "wrong_given_agree": 7.64,
+      "vote_error": 17.83,
+      "order_flip": 13
+    },
+    "M1": {
+      "accuracy": 83.5,
+      "all_wrong": null,
+      "agreement": null,
+      "wrong_given_agree": null,
+      "vote_error": 16.5,
+      "order_flip": 13
+    },
+    "M2": {
+      "accuracy": 88.5,
+      "all_wrong": null,
+      "agreement": null,
+      "wrong_given_agree": null,
+      "vote_error": 11.5,
+      "order_flip": 1
+    },
+    "M3": {
+      "accuracy": 74.5,
+      "all_wrong": null,
+      "agreement": null,
+      "wrong_given_agree": null,
+      "vote_error": 25.5,
+      "order_flip": 37
+    }
+  },
+  "contrasts_pp": [
+    {
+      "contrast": "E-C",
+      "metric": "all_wrong",
+      "delta": -2,
+      "ci95": [
+        -4,
+        -0.5
+      ]
+    },
+    {
+      "contrast": "E-C",
+      "metric": "accuracy",
+      "delta": 3,
+      "ci95": [
+        -1,
+        7
+      ]
+    },
+    {
+      "contrast": "E-F",
+      "metric": "accuracy",
+      "delta": -1.5,
+      "ci95": [
+        -4.5,
+        1.5
+      ]
+    },
+    {
+      "contrast": "E-F",
+      "metric": "all_wrong",
+      "delta": -1.5,
+      "ci95": [
+        -3.5,
+        0
+      ]
+    }
+  ],
+  "transitions_C_to_E_mean_pairs": {
+    "old_all_wrong": 6,
+    "now_correct": 0,
+    "now_split_wrong": 2,
+    "still_all_wrong": 4,
+    "rescued": 5.5,
+    "harmed": 2.5
+  },
+  "review_F_errors": [
+    {
+      "budget_pct": 10,
+      "recall_pct": {
+        "random": 10,
+        "F": 22.33,
+        "F+C": 26.24,
+        "F+E": 30.6
+      },
+      "precision_pct": {
+        "F+C": 38.04,
+        "F+E": 44.36
+      }
+    },
+    {
+      "budget_pct": 20,
+      "recall_pct": {
+        "random": 20,
+        "F": 44.66,
+        "F+C": 44.66,
+        "F+E": 54.33
+      }
+    }
+  ],
+  "tokens": {
+    "M1": {
+      "input": 151392,
+      "output": 804
+    },
+    "M2": {
+      "input": 173358,
+      "output": 219828
+    },
+    "M3": {
+      "input": 149426,
+      "output": 7810
+    },
+    "total": {
+      "input": 474176,
+      "output": 228442
+    }
+  },
+  "test_status": "not started"
+}

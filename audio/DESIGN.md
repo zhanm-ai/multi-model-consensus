@@ -4,7 +4,7 @@
 
 [运行手册](README.md) · [预实验决策记录](DECISION.md) · [分组与提示词源码](protocol.py) · [统计实现](report.py)
 
-版本 audio-v1。状态为实验设计与代码验证完成，尚未得到真实模型结论。目标为 [ICME 2027 多媒体评测专题](https://2027.ieeeicme.org/authors/special-sessions) 中的 AI 评测器鲁棒性与人类偏好建模。项目保留 [ASR 备选研究](../README.md)。
+版本 audio-v1。已完成 [v4 真实预实验](progress/README.md)，正式集尚未启动。本文保留原实验设计，[预实验后新增的分析](progress/RESEARCH.md) 单列。目标为 [ICME 2027 多媒体评测专题](https://2027.ieeeicme.org/authors/special-sessions) 中的 AI 评测器鲁棒性与人类偏好建模。项目保留 [ASR 备选研究](../README.md)。
 
 ## 1. 问题、贡献与边界
 

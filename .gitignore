@@ -8,3 +8,11 @@ audio/*.local.json
 *.sqlite-*
 *_eval.json
 .icme-audio/
+**/pilot-v*-results/
+**/pairs.jsonl
+**/manifest.json
+**/models.json
+**/writer.lock
+*.zip
+*.parquet
+**/v4-audit*.txt
