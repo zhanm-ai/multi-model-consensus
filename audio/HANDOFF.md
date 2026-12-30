@@ -1,6 +1,12 @@
 # 给另一台电脑上的 Codex
 
-## 当前任务 · 5A+，仅运行离线补充分析
+## 当前任务 · 5B 正式验证
+
+[5A+ 结果](phase5/PLUS_RESULTS.md) · [5B 执行方案](phase5/VALIDATION.md)
+
+> 同步 main，按 audio/phase5/VALIDATION.md 执行 5B。保留 v4，先预检，仅在正式请求总预算已获批准且配置核对通过后启动或续跑。完成后生成三份报告并回传中文脱敏汇总，否则只报预检结果。
+
+## 5A+ 已完成，以下供复现
 
 [5A 实验机报告](phase5/RESULTS.md) · [5A+ 方案和命令](phase5/PLUS.md)
 

@@ -1,12 +1,12 @@
 # Do We Really Need More Judges?
 
-**我们真的需要更多裁判吗？** · [5A 结果](audio/phase5/RESULTS.md) · [5A+ 实验与命令](audio/phase5/PLUS.md) · [给实验机的指令](audio/HANDOFF.md)
+**我们真的需要更多裁判吗？** · [5A+ 结果](audio/phase5/PLUS_RESULTS.md) · [5B 正式验证](audio/phase5/VALIDATION.md) · [给实验机的指令](audio/HANDOFF.md)
 
 ## 当前实验 · 音频描述评测
 
 **给三个文本裁判分配不同的参考描述，能否减少它们一起选错的情况？** 在 Clotho-Eval 和 AudioCaps-Eval 上，用听音者的偏好检验六组方案。无需本地 GPU 或模型训练。
 
-**5A 已完成，下一步是 5A+ 离线分析。** 100 段录音的预实验中，复核前 10% 时，只看分歧找出 22.33% 的多数票错误，按谁持异议分层为 41.61%。四格排序及五种格内细排均为 41.38%，需要核对预算边界。强裁判选择及四格分数使用了预实验标签。独立正式集尚未启动。
+**5A+ 已完成，下一步是 5B 预检。** 固定 M2 作答，复核 10% 时，两人与三人分歧筛查每百对分别漏 8.25 和 9.12 个错误，20% 时分别漏 6.92 和 6.74 个。以上为 100 段录音的探索性结果，正式集尚未启动。
 
 **[第四阶段实测与配对区间](audio/phase4/RESULTS.md) · [文献重合与 ICME 投稿判断](audio/phase5/LITERATURE.md) · [第五阶段方案](audio/phase5/README.md) · [实验机操作说明](audio/HANDOFF.md)**
 

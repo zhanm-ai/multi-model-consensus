@@ -1,6 +1,6 @@
 # 第五阶段实验方案 · 谁持异议，什么时候值得再看参考？
 
-**5A 已完成，5B 未启动。** [实测汇总](RESULTS.md) · [当前任务 5A+](PLUS.md)。下文保留 v4-P5 的原始设计和复现步骤。未改变 audio-v1 采集协议。
+**5A+ 已完成，5B 未启动。** [5A 汇总](RESULTS.md) · [5A+ 结果](PLUS_RESULTS.md) · [5B 执行入口](VALIDATION.md)。下文保留 v4-P5 的原始设计和复现步骤。未改变 audio-v1 采集协议。
 
 [已有实测](../phase4/RESULTS.md) · [文献重合与投稿判断](LITERATURE.md) · [分析代码](offline.py) · [交接指令](../HANDOFF.md) · [原始设计](../DESIGN.md)
 

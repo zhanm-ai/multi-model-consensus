@@ -1,6 +1,6 @@
 # 在另一台电脑运行音频描述评测
 
-**5A 已归档。** [5A 实测汇总](phase5/RESULTS.md) · [相关工作](phase5/LITERATURE.md) · [5A+ 实验机操作](phase5/PLUS.md)。本轮只做离线分析，不启动正式集。
+**5A+ 已归档。** [5A+ 汇总](phase5/PLUS_RESULTS.md) · [相关工作](phase5/LITERATURE.md) · [5B 预检与正式验证](phase5/VALIDATION.md)。已有 v4 的电脑按 5B 文档执行。
 
 **已有 v4 的电脑先看 [离线复核](HANDOFF.md)，无需重跑预实验。** 在本目录执行 `python ../pilot_audit.py --summary` 核对 [进度报告](progress/README.md)。执行 `python ../pilot_audit.py` 可进一步读取实验机上的逐条记录。下文仅供从头复现，示例编号 v1 与已完成的 v4 相互独立。
 
