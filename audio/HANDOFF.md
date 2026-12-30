@@ -1,6 +1,15 @@
 # 给另一台电脑上的 Codex
 
-## 当前任务 · 第五阶段 5A，仅读已有预实验
+## 当前任务 · 5A+，仅运行离线补充分析
+
+[5A 实验机报告](phase5/RESULTS.md) · [5A+ 方案和命令](phase5/PLUS.md)
+
+```text
+在 zhanm-ai/multi-model-consensus 仓库保留本地修改与 v4 记录，安全快进同步 main。阅读 audio/phase5/RESULTS.md 与 PLUS.md。只执行 PLUS.md 的离线命令，运行单元测试和 python phase5/plus.py，输出新文件到本机运行目录。缺少原始文件时列出缺项，禁止补造数据、调用模型或启动 5B。
+先逐顺序核验 D2、D1、D3、U 的错数和总数及 10% 截止边界。再按 PLUS.md 最后一节回传中文脱敏汇总，特别比较仅用 M2、加入 M1、再加入 M3 时的每百对漏错。注明留一排序局限、假设计费单位、未运行正式集。保留原始文件在本地。
+```
+
+## 第五阶段 5A 已完成，以下仅供复现
 
 [文献与 ICME 判断](phase5/LITERATURE.md) · [第四阶段实测](phase4/RESULTS.md) · [第五阶段设计与命令](phase5/README.md)
 

@@ -1,10 +1,10 @@
 # 第五阶段实验方案 · 谁持异议，什么时候值得再看参考？
 
-**状态是待执行的分析方案。** 第四阶段结束后制定，版本 v4-P5，2026-12-30。现在可在保有 v4 的电脑上执行 5A，全程离线。5B 是独立的正式实验计划，尚未启动。没有新增模型调用预算。本文件不改变 audio-v1 的采集协议。
+**5A 已完成，5B 未启动。** [实测汇总](RESULTS.md) · [当前任务 5A+](PLUS.md)。下文保留 v4-P5 的原始设计和复现步骤。未改变 audio-v1 采集协议。
 
 [已有实测](../phase4/RESULTS.md) · [文献重合与投稿判断](LITERATURE.md) · [分析代码](offline.py) · [交接指令](../HANDOFF.md) · [原始设计](../DESIGN.md)
 
-**建议工作题目**　*Who Dissents, and What Do They Read? Auditing LLM Judges for Audio Caption Evaluation*
+**当前工作题目**　*Do We Really Need More Judges?*
 
 **给编辑的决策问题**　假设有一批机器写的音频描述，每段录音有两个候选。三位文本裁判读完同一组人工参考后选出一个。编辑只能复听其中一成候选对。只知道谁反对多数，能筛出多少风险？花同样的三次追加调用，换参考和换顺序哪个更有用？
 
