@@ -178,7 +178,7 @@ Candidates:
 
 | 论文与版本 | 已有研究 | 对本项目的直接约束 |
 |---|---|---|
-| [N-best T5](https://www.isca-archive.org/interspeech_2023/ma23e_interspeech.html) · Interspeech 2023 | 利用多候选训练纠错模型，论文[表 5](https://www.isca-archive.org/interspeech_2023/ma23e_interspeech.pdf#page=4)已比较打乱与逆序 | 名次本身可能携带信号。保留原序基线，加一组显示原始名次后再打乱的实验 |
+| [Adapting an Unadaptable ASR System，表 5](https://www.isca-archive.org/interspeech_2023/ma23f_interspeech.pdf#page=4) · Interspeech 2023 | 在 LibriSpeech test-other 上将相同的 10 条候选输入 N-best T5，按原序、随机顺序、逆序得到的 WER 分别为 6.39%、6.82%、7.18% | [后续研究 §VI-C](https://api.repository.cam.ac.uk/server/api/core/bitstreams/55e62442-b4f4-4212-bbd1-a6e24d427dc1/content#page=8)对零样本 GPT-3.5 和 GPT-4 未观察到显著性能差异。保留原序对照，分模型报告逐条翻转率和整体 WER |
 | [Listen Again and Choose the Right Answer](https://aclanthology.org/2024.findings-acl.37/) · Findings of ACL 2024 | 指出候选高度相似可能干扰纠错，并利用原始语音提供补充信息 | 分开分析完全重复和少量词不同的近重复。首轮只处理完全重复，避免误删人名、地名和数字 |
 | [Copies or Sources?](https://arxiv.org/abs/2610.06192) · arXiv 2026 | 固定原始证据，测量多智能体汇总者如何给复述计权 | 不能将“重复会影响判断”单独作为创新。E1 进一步观察多位独立选择者何时共同转向一个错项 |
 | [Minority Sentinel](https://arxiv.org/abs/2606.29270) · 作者标注为 SIGIR 2026 AgentSearch Workshop 接收 | 从辩论日志提取特征，训练分类器判断何时推翻多数意见 | 比较无需训练、无辩论日志的复核策略，同时计入错误推翻正确多数的代价 |
